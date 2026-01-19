@@ -19,9 +19,9 @@ import com.help.app.data.repository.ServiceRepository
 @ExperimentalMaterial3Api
 @Composable
 fun HomeScreen(
+    modifier: Modifier = Modifier,
     onServiceClick: (String) -> Unit = {},
-    onHistoryClick: () -> Unit = {},
-    modifier: Modifier = Modifier
+    onHistoryClick: () -> Unit = {}
 ) {
   Scaffold(
     topBar = { HelpTopBar(title = "Home", onHistoryClick = onHistoryClick) },

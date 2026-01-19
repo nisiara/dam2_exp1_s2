@@ -6,7 +6,7 @@ data class Service(
     val id: String,
     val name: String,
     val description: String,
-    val basePrice: Double, // Cambiado a Double para cálculos
+    val basePrice: Double,
     val icon: ImageVector,
     val imageResId: Int
 ) {
